@@ -1,0 +1,456 @@
+{
+  "project": "COUNTER LORESTAN",
+  "studio": "JAVARYX STUDIOS",
+  "models": [
+    {
+      "name": "SK_Soldier_CT",
+      "title": "Modern Tactical Soldier",
+      "uid": "ab88f581b1ba46f2a0bd33de06040533",
+      "sourceUrl": "https://sketchfab.com/3d-models/ab88f581b1ba46f2a0bd33de06040533",
+      "author": "ItsKrish7",
+      "license": "by",
+      "faceCount": 378634,
+      "vertexCount": 189305,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Characters/SK_Soldier_CT.glb",
+      "bytes": 17089976
+    },
+    {
+      "name": "SK_Soldier_Enemy",
+      "title": "Tactical Soldier In Combat Gear",
+      "uid": "970fbda053024c20a84a0714e4538887",
+      "sourceUrl": "https://sketchfab.com/3d-models/970fbda053024c20a84a0714e4538887",
+      "author": "restore50",
+      "license": "by",
+      "faceCount": 363557,
+      "vertexCount": 181745,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Characters/SK_Soldier_Enemy.glb",
+      "bytes": 25371436
+    },
+    {
+      "name": "SK_Soldier_Rigged",
+      "title": "Soldier fully rigged character",
+      "uid": "d5ee1b51099741d2b5e4010f4f781263",
+      "sourceUrl": "https://sketchfab.com/3d-models/d5ee1b51099741d2b5e4010f4f781263",
+      "author": "Bad boy for life",
+      "license": "by",
+      "faceCount": 25940,
+      "vertexCount": 14694,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Characters/SK_Soldier_Rigged.glb",
+      "bytes": 10666740
+    },
+    {
+      "name": "ANIM_Locomotion",
+      "title": "Walk Cycles Idle, Walk, and Run.",
+      "uid": "2d61ea59510f4632a26fb28fbc540bf9",
+      "sourceUrl": "https://sketchfab.com/3d-models/2d61ea59510f4632a26fb28fbc540bf9",
+      "author": "Samantha Guillen",
+      "license": "by",
+      "faceCount": 60095,
+      "vertexCount": 30558,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Characters/ANIM_Locomotion.glb",
+      "bytes": 13879520
+    },
+    {
+      "name": "SK_AK47",
+      "title": "AK 47",
+      "uid": "06262bdca3b44bd8b432ee4c69317f8c",
+      "sourceUrl": "https://sketchfab.com/3d-models/06262bdca3b44bd8b432ee4c69317f8c",
+      "author": "Aleksei Vlasov ⚡ CRWDE",
+      "license": "by",
+      "faceCount": 6464,
+      "vertexCount": 3256,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Weapons/SK_AK47.glb",
+      "bytes": 4093116
+    },
+    {
+      "name": "SK_M762",
+      "title": "M762 Assault Rifle",
+      "uid": "5ed428b81547487582dbba8a2ec746de",
+      "sourceUrl": "https://sketchfab.com/3d-models/5ed428b81547487582dbba8a2ec746de",
+      "author": "STALKER",
+      "license": "by",
+      "faceCount": 16677,
+      "vertexCount": 8949,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Weapons/SK_M762.glb",
+      "bytes": 2629352
+    },
+    {
+      "name": "SK_AK12",
+      "title": "AK12 - 3D Model Assault Rifle",
+      "uid": "d431b6b4931743a79536b1308da21c7e",
+      "sourceUrl": "https://sketchfab.com/3d-models/d431b6b4931743a79536b1308da21c7e",
+      "author": "momsboxtv",
+      "license": "by",
+      "faceCount": 23493,
+      "vertexCount": 12985,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Weapons/SK_AK12.glb",
+      "bytes": 2310592
+    },
+    {
+      "name": "SM_FalakCastle",
+      "title": "Olavinlinna - Olaf's Castle",
+      "uid": "7c5f6a4da3f24ce0b31443b9dd80d743",
+      "sourceUrl": "https://sketchfab.com/3d-models/7c5f6a4da3f24ce0b31443b9dd80d743",
+      "author": "3Dystopia",
+      "license": "by",
+      "faceCount": 203686,
+      "vertexCount": 102172,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Architecture/SM_FalakCastle.glb",
+      "bytes": 7397248
+    },
+    {
+      "name": "SM_PersianColumn",
+      "title": "Persian Column",
+      "uid": "07fc9264fa024bceafcfdf7406949188",
+      "sourceUrl": "https://sketchfab.com/3d-models/07fc9264fa024bceafcfdf7406949188",
+      "author": "Mohammad Rajabloo",
+      "license": "by",
+      "faceCount": 119650,
+      "vertexCount": 72979,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Architecture/SM_PersianColumn.glb",
+      "bytes": 4343652
+    },
+    {
+      "name": "SM_VillageKit",
+      "title": "Village / Town Assets",
+      "uid": "adf2e5a787804ffcaaa1ad6d541278d5",
+      "sourceUrl": "https://sketchfab.com/3d-models/adf2e5a787804ffcaaa1ad6d541278d5",
+      "author": "imwolfgang",
+      "license": "by",
+      "faceCount": 473769,
+      "vertexCount": 264887,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Architecture/SM_VillageKit.glb",
+      "bytes": 18267712
+    },
+    {
+      "name": "SM_KhorramabadSt",
+      "title": "Issum, The town on Capital Isle",
+      "uid": "e433923a64d549fabb2d30635d643ab6",
+      "sourceUrl": "https://sketchfab.com/3d-models/e433923a64d549fabb2d30635d643ab6",
+      "author": "Olee",
+      "license": "by",
+      "faceCount": 193968,
+      "vertexCount": 119789,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Architecture/SM_KhorramabadSt.glb",
+      "bytes": 19347352
+    },
+    {
+      "name": "SM_ZagrosMountains",
+      "title": "landscape forest & mountains",
+      "uid": "94809d21d7aa4cfe9b658a111b35a42c",
+      "sourceUrl": "https://sketchfab.com/3d-models/94809d21d7aa4cfe9b658a111b35a42c",
+      "author": "dasy444",
+      "license": "by",
+      "faceCount": 18600,
+      "vertexCount": 31558,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Nature/SM_ZagrosMountains.glb",
+      "bytes": 15695700
+    },
+    {
+      "name": "SM_BisheWaterfall",
+      "title": "Waterfall",
+      "uid": "d2584b93416a4bf6b543e520a8583d5d",
+      "sourceUrl": "https://sketchfab.com/3d-models/d2584b93416a4bf6b543e520a8583d5d",
+      "author": "Digitise3D",
+      "license": "by",
+      "faceCount": 335916,
+      "vertexCount": 165074,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Nature/SM_BisheWaterfall.glb",
+      "bytes": 13459668
+    },
+    {
+      "name": "SM_StoneBridge",
+      "title": "Medieval Stone Bridge",
+      "uid": "cddc91589bad41e3a26f9d5467acfa14",
+      "sourceUrl": "https://sketchfab.com/3d-models/cddc91589bad41e3a26f9d5467acfa14",
+      "author": "Sereib",
+      "license": "by",
+      "faceCount": 374400,
+      "vertexCount": 189647,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Nature/SM_StoneBridge.glb",
+      "bytes": 21749956
+    },
+    {
+      "name": "SM_OakTree",
+      "title": "Oak Tree",
+      "uid": "ed9401a0cae24967a620f90348b1b7be",
+      "sourceUrl": "https://sketchfab.com/3d-models/ed9401a0cae24967a620f90348b1b7be",
+      "author": "Atrahasis",
+      "license": "by",
+      "faceCount": 183680,
+      "vertexCount": 136213,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Nature/SM_OakTree.glb",
+      "bytes": 9538060
+    },
+    {
+      "name": "SM_RockCliff",
+      "title": "Stylized Rock Cliff",
+      "uid": "4724b6687ef548f0b431c50e0d03f274",
+      "sourceUrl": "https://sketchfab.com/3d-models/4724b6687ef548f0b431c50e0d03f274",
+      "author": "Luka Petkovic",
+      "license": "by",
+      "faceCount": 10596,
+      "vertexCount": 5300,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Nature/SM_RockCliff.glb",
+      "bytes": 2423960
+    },
+    {
+      "name": "SM_CityCar",
+      "title": "PUBG car 3d model, car model, 3d car model",
+      "uid": "2fea9005398e461193880e8d6d51ab20",
+      "sourceUrl": "https://sketchfab.com/3d-models/2fea9005398e461193880e8d6d51ab20",
+      "author": "Almas Hafeez",
+      "license": "by",
+      "faceCount": 148202,
+      "vertexCount": 76688,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Vehicles/SM_CityCar.glb",
+      "bytes": 12922764
+    },
+    {
+      "name": "SM_Jeep",
+      "title": "Jeep Willys Pickup",
+      "uid": "9abffd2c23af48f1b77ea786a5917efd",
+      "sourceUrl": "https://sketchfab.com/3d-models/9abffd2c23af48f1b77ea786a5917efd",
+      "author": "jvouillon",
+      "license": "by",
+      "faceCount": 346428,
+      "vertexCount": 176246,
+      "animationCount": 0,
+      "format": "glb",
+      "path": "UE5/Content/ThirdParty/Models/Vehicles/SM_Jeep.glb",
+      "bytes": 16637040
+    }
+  ],
+  "textures": [
+    {
+      "name": "Asphalt",
+      "polyhavenId": "asphalt_02",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/Asphalt/T_Asphalt_BaseColor.jpg",
+          "bytes": 3075676,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/Asphalt/T_Asphalt_Normal.jpg",
+          "bytes": 4943950,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/Asphalt/T_Asphalt_Roughness.jpg",
+          "bytes": 2230457,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/Asphalt/T_Asphalt_ORM.jpg",
+          "bytes": 1299186,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "CastleStone",
+      "polyhavenId": "rock_wall_02",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/rock_wall_02",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/CastleStone/T_CastleStone_BaseColor.jpg",
+          "bytes": 1209071,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/CastleStone/T_CastleStone_Normal.jpg",
+          "bytes": 763948,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/CastleStone/T_CastleStone_Roughness.jpg",
+          "bytes": 1013133,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/CastleStone/T_CastleStone_ORM.jpg",
+          "bytes": 848763,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "VillageCobble",
+      "polyhavenId": "cobblestone_floor_08",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/cobblestone_floor_08",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/VillageCobble/T_VillageCobble_BaseColor.jpg",
+          "bytes": 2289909,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/VillageCobble/T_VillageCobble_Normal.jpg",
+          "bytes": 3948187,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/VillageCobble/T_VillageCobble_Roughness.jpg",
+          "bytes": 1657928,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/VillageCobble/T_VillageCobble_ORM.jpg",
+          "bytes": 805558,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "ZagrosGround",
+      "polyhavenId": "aerial_grass_rock",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/aerial_grass_rock",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/ZagrosGround/T_ZagrosGround_BaseColor.jpg",
+          "bytes": 2624635,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/ZagrosGround/T_ZagrosGround_Normal.jpg",
+          "bytes": 3799025,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/ZagrosGround/T_ZagrosGround_Roughness.jpg",
+          "bytes": 1495844,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/ZagrosGround/T_ZagrosGround_ORM.jpg",
+          "bytes": 945301,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "ForestGround",
+      "polyhavenId": "brown_mud_leaves_01",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/ForestGround/T_ForestGround_BaseColor.jpg",
+          "bytes": 4539452,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/ForestGround/T_ForestGround_Normal.jpg",
+          "bytes": 5688696,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/ForestGround/T_ForestGround_Roughness.jpg",
+          "bytes": 2421908,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/ForestGround/T_ForestGround_ORM.jpg",
+          "bytes": 3697743,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "Concrete",
+      "polyhavenId": "concrete_wall_008",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/concrete_wall_008",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/Concrete/T_Concrete_BaseColor.jpg",
+          "bytes": 2666189,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/Concrete/T_Concrete_Normal.jpg",
+          "bytes": 2342650,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/Concrete/T_Concrete_Roughness.jpg",
+          "bytes": 1458273,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/Concrete/T_Concrete_ORM.jpg",
+          "bytes": 2585631,
+          "resolution": "2k"
+        }
+      }
+    },
+    {
+      "name": "TreeBark",
+      "polyhavenId": "bark_brown_02",
+      "license": "CC0",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "maps": {
+        "BaseColor": {
+          "file": "UE5/Content/ThirdParty/Textures/TreeBark/T_TreeBark_BaseColor.jpg",
+          "bytes": 2356592,
+          "resolution": "2k"
+        },
+        "Normal": {
+          "file": "UE5/Content/ThirdParty/Textures/TreeBark/T_TreeBark_Normal.jpg",
+          "bytes": 3707907,
+          "resolution": "2k"
+        },
+        "Roughness": {
+          "file": "UE5/Content/ThirdParty/Textures/TreeBark/T_TreeBark_Roughness.jpg",
+          "bytes": 1236654,
+          "resolution": "2k"
+        },
+        "ORM": {
+          "file": "UE5/Content/ThirdParty/Textures/TreeBark/T_TreeBark_ORM.jpg",
+          "bytes": 849538,
+          "resolution": "2k"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ANIM_Locomotion",
+  "title": "Walk Cycles Idle, Walk, and Run.",
+  "uid": "2d61ea59510f4632a26fb28fbc540bf9",
+  "sourceUrl": "https://sketchfab.com/3d-models/2d61ea59510f4632a26fb28fbc540bf9",
+  "author": "Samantha Guillen",
+  "license": "by",
+  "faceCount": 60095,
+  "vertexCount": 30558,
+  "animationCount": 0,
+  "format": "glb",
+  "path": "UE5/Content/ThirdParty/Models/Characters/ANIM_Locomotion.glb",
+  "bytes": 13879520
+}
